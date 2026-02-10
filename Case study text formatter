@@ -1,0 +1,7 @@
+public class TextFormatter {
+    public static void main(String[] args) {
+        String text = "h e l l o  w o r l d";
+        String formatted = text.replace(" ", "");
+        System.out.println("Formatted text: " + formatted);
+    }
+}
